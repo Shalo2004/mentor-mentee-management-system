@@ -1,0 +1,2 @@
+REG001	Sample Student A	Dr. Sample Mentor	82.5	42	45
+REG002	Sample Student B	Dr. Sample Mentor	67.0	30	45
